@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **30 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **31 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -179,6 +179,14 @@
 **样片：《一天的作息》** · 10 秒 · [视频](samples/39-pictogram-motion/sample.mp4) · [字幕](samples/39-pictogram-motion/sample.srt) · [素材来源](samples/39-pictogram-motion/CREDITS.txt)
 
 [![一天的作息](samples/39-pictogram-motion/poster.jpg)](samples/39-pictogram-motion/sample.mp4)
+
+### 40 · 包豪斯几何（Bauhaus Shapes）
+
+包豪斯几何：只用圆、方、三角和直线，在浅色纸面上平涂；每个图形的面积就是数量，细细的构造线先画出来再收起。
+
+**样片：《地球上的水是咸的》** · 10 秒 · [视频](samples/40-bauhaus-shapes/sample.mp4) · [字幕](samples/40-bauhaus-shapes/sample.srt) · [素材来源](samples/40-bauhaus-shapes/CREDITS.txt)
+
+[![地球上的水是咸的](samples/40-bauhaus-shapes/poster.jpg)](samples/40-bauhaus-shapes/sample.mp4)
 
 ## 线稿图解
 
