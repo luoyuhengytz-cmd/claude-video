@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **31 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **32 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -187,6 +187,14 @@
 **样片：《地球上的水是咸的》** · 10 秒 · [视频](samples/40-bauhaus-shapes/sample.mp4) · [字幕](samples/40-bauhaus-shapes/sample.srt) · [素材来源](samples/40-bauhaus-shapes/CREDITS.txt)
 
 [![地球上的水是咸的](samples/40-bauhaus-shapes/poster.jpg)](samples/40-bauhaus-shapes/sample.mp4)
+
+### 41 · 扁平尺度漫游（Scale Zoom Explainer）
+
+扁平尺度漫游：深夜蓝底上的扁平图形，一个镜头眼睛的小向导带路，连续变焦穿过一个个数量级，角落的尺度条实时读出视野大小。
+
+**样片：《从操场飞到银河系》** · 10 秒 · [视频](samples/41-flat-space-explainer/sample.mp4) · [字幕](samples/41-flat-space-explainer/sample.srt) · [素材来源](samples/41-flat-space-explainer/CREDITS.txt)
+
+[![从操场飞到银河系](samples/41-flat-space-explainer/poster.jpg)](samples/41-flat-space-explainer/sample.mp4)
 
 ## 线稿图解
 

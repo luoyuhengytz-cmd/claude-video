@@ -1,0 +1,6 @@
+《从操场飞到银河系》 · Scale Zoom Explainer · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Scale Zoom Explainer.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: contrabass_pizz, glockenspiel, hand_chimes, harp, marimba, timpani, triangle, vibraphone, vibraphone_bowed.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
