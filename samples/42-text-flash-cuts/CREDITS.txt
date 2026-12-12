@@ -1,0 +1,7 @@
+《末班地铁》 · Text Flash Cuts · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Text Flash Cuts.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: bass_drum, cellos_pizz, contrabass_pizz, gong, harpsichord, horn, timpani, trombone, tuba, tubular_bells, violins_trem, woodblock.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Characters: generated with OpenAI image generation via the Codex CLI (user's own account); all other picture elements drawn in code.

@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **32 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **33 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -195,6 +195,14 @@
 **样片：《从操场飞到银河系》** · 10 秒 · [视频](samples/41-flat-space-explainer/sample.mp4) · [字幕](samples/41-flat-space-explainer/sample.srt) · [素材来源](samples/41-flat-space-explainer/CREDITS.txt)
 
 [![从操场飞到银河系](samples/41-flat-space-explainer/poster.jpg)](samples/41-flat-space-explainer/sample.mp4)
+
+### 42 · 文字闪切（Text Flash Cuts）
+
+文字闪切：满屏粗体明朝体文字卡只闪几帧，红黑白三色，符号化的车厢与隧道，人物是剪影、特写和标志性的回头，紧张悬疑。人物由图像生成，其余全用代码画。
+
+**样片：《末班地铁》** · 10 秒 · [视频](samples/42-text-flash-cuts/sample.mp4) · [字幕](samples/42-text-flash-cuts/sample.srt) · [素材来源](samples/42-text-flash-cuts/CREDITS.txt)
+
+[![末班地铁](samples/42-text-flash-cuts/poster.jpg)](samples/42-text-flash-cuts/sample.mp4)
 
 ## 线稿图解
 
