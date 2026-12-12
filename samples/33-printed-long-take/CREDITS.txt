@@ -1,0 +1,6 @@
+《雪山上的雪豹》 · Scratchboard Long Take · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Scratchboard Long Take.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: cellos, contrabass_pizz, glockenspiel, gran_cassa, harp, horn, timpani, vibraphone_bowed.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)

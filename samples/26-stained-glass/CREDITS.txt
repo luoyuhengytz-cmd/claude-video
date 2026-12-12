@@ -1,0 +1,6 @@
+《鲸鱼跃出海面》 · Stained Glass · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Stained Glass.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: hand_chimes, harp, organ_soft, timpani, tubular_bells.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)

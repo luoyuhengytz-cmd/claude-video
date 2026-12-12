@@ -1,2 +1,257 @@
 # claude-video
-尝试各种风格vibe视频
+
+尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
+
+目前共 **28 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+
+## 剪辑纪实
+
+### 01 · 字幕新闻（Caption News）
+
+竖屏短视频式的大字幕新闻：粗体关键句压在画面上，数字和图表跟着旁白逐条弹出，一句话一个信息点。
+
+**样片：《中国高铁突破5万公里》** · 10 秒 · [视频](samples/01-caption-news/sample.mp4) · [字幕](samples/01-caption-news/sample.srt) · [素材来源](samples/01-caption-news/CREDITS.txt)
+
+[![中国高铁突破5万公里](samples/01-caption-news/poster.jpg)](samples/01-caption-news/sample.mp4)
+
+### 03 · 实时倒计时分屏（Live Countdown Split-screen）
+
+直播式分屏倒计时：多路画面并排，T- 时钟一秒一秒往下走，声音和字幕都卡在读秒上。
+
+**样片：《阿尔忒弥斯一号点火前7秒》** · 11 秒 · [视频](samples/03-countdown/sample.mp4) · [字幕](samples/03-countdown/sample.srt) · [素材来源](samples/03-countdown/CREDITS.txt)
+
+[![阿尔忒弥斯一号点火前7秒](samples/03-countdown/poster.jpg)](samples/03-countdown/sample.mp4)
+
+### 04 · 城市交响曲（City Symphony）
+
+城市交响曲：没有解说，只用剪辑节奏讲一座城市，画面切换跟着音乐的节拍走。
+
+**样片：《城市之夜》** · 10 秒 · [视频](samples/04-city-symphony/sample.mp4) · [素材来源](samples/04-city-symphony/CREDITS.txt)
+
+[![城市之夜](samples/04-city-symphony/poster.jpg)](samples/04-city-symphony/sample.mp4)
+
+### 08 · 电视新闻包装（Broadcast News Package）
+
+电视新闻包装：台标、下三分之一字幕条、数据图表和主播口播，像晚间新闻里的一条报道。
+
+**样片：《今年高考报名1290万人》** · 10 秒 · [视频](samples/08-news-package/sample.mp4) · [字幕](samples/08-news-package/sample.srt) · [素材来源](samples/08-news-package/CREDITS.txt)
+
+[![今年高考报名1290万人](samples/08-news-package/poster.jpg)](samples/08-news-package/sample.mp4)
+
+## 传统工艺
+
+### 23 · 浮世绘（Ukiyo-e）
+
+浮世绘：木版套色的平涂色块、深蓝渐变天空和细黑描线，画面像一张江户时代的版画。
+
+**样片：《富士山下的新干线》** · 10 秒 · [视频](samples/23-ukiyoe/sample.mp4) · [字幕](samples/23-ukiyoe/sample.srt) · [素材来源](samples/23-ukiyoe/CREDITS.txt)
+
+[![富士山下的新干线](samples/23-ukiyoe/poster.jpg)](samples/23-ukiyoe/sample.mp4)
+
+### 24 · 红色窗花剪纸（Red Paper-cut）
+
+红色窗花剪纸：一张红纸剪出的镂空图案，对称、带锯齿纹，在灯下一层层展开。
+
+**样片：《嫦娥奔月》** · 10 秒 · [视频](samples/24-papercut-red/sample.mp4) · [字幕](samples/24-papercut-red/sample.srt) · [素材来源](samples/24-papercut-red/CREDITS.txt)
+
+[![嫦娥奔月](samples/24-papercut-red/poster.jpg)](samples/24-papercut-red/sample.mp4)
+
+### 25 · 纸雕灯影（Paper-cut Lightbox）
+
+纸雕灯影：几层白纸前后叠放，背后打光，深浅不同的剪影形成有景深的光盒。
+
+**样片：《森林里的萤火虫》** · 10 秒 · [视频](samples/25-paper-lantern/sample.mp4) · [字幕](samples/25-paper-lantern/sample.srt) · [素材来源](samples/25-paper-lantern/CREDITS.txt)
+
+[![森林里的萤火虫](samples/25-paper-lantern/poster.jpg)](samples/25-paper-lantern/sample.mp4)
+
+### 26 · 彩色玻璃窗（Stained Glass）
+
+彩色玻璃窗：粗铅条分割的彩色玻璃块，光从窗外透进来，颜色随光线流动。
+
+**样片：《鲸鱼跃出海面》** · 10 秒 · [视频](samples/26-stained-glass/sample.mp4) · [字幕](samples/26-stained-glass/sample.srt) · [素材来源](samples/26-stained-glass/CREDITS.txt)
+
+[![鲸鱼跃出海面](samples/26-stained-glass/poster.jpg)](samples/26-stained-glass/sample.mp4)
+
+### 27 · 金箔彩绘（Gilded Illumination）
+
+金箔彩绘：中世纪手抄本风格，金箔边框、矿物颜料平涂和装饰花纹。
+
+**样片：《九色鹿》** · 10 秒 · [视频](samples/27-gilded-illumination/sample.mp4) · [字幕](samples/27-gilded-illumination/sample.srt) · [素材来源](samples/27-gilded-illumination/CREDITS.txt)
+
+[![九色鹿](samples/27-gilded-illumination/poster.jpg)](samples/27-gilded-illumination/sample.mp4)
+
+## 印刷版画
+
+### 28 · 孔版印刷（Risograph Print）
+
+孔版印刷：两三种荧光油墨叠印，带套版错位和颗粒网点，像独立出版物的海报。
+
+**样片：《猫在屋顶看月亮》** · 10 秒 · [视频](samples/28-risograph/sample.mp4) · [字幕](samples/28-risograph/sample.srt) · [素材来源](samples/28-risograph/CREDITS.txt)
+
+[![猫在屋顶看月亮](samples/28-risograph/poster.jpg)](samples/28-risograph/sample.mp4)
+
+### 29 · 网点档案（Halftone Dossier）
+
+网点档案：老报纸的半色调网点加上卷宗编号和印章，把小事拍成一份调查档案。
+
+**样片：《闹钟赖床案》** · 10 秒 · [视频](samples/29-halftone-dossier/sample.mp4) · [字幕](samples/29-halftone-dossier/sample.srt) · [素材来源](samples/29-halftone-dossier/CREDITS.txt)
+
+[![闹钟赖床案](samples/29-halftone-dossier/poster.jpg)](samples/29-halftone-dossier/sample.mp4)
+
+### 30 · 木刻版画（Woodcut Print）
+
+木刻版画：黑白刀刻的粗线条和排线，明暗反差强烈，画面有刻刀的力度。
+
+**样片：《铁匠打铁》** · 10 秒 · [视频](samples/30-woodcut/sample.mp4) · [字幕](samples/30-woodcut/sample.srt) · [素材来源](samples/30-woodcut/CREDITS.txt)
+
+[![铁匠打铁](samples/30-woodcut/poster.jpg)](samples/30-woodcut/sample.mp4)
+
+### 31 · 铜版画（Copperplate Engraving）
+
+铜版画：细密的排线和交叉线塑造明暗，像旧百科全书或博物志里的插图。
+
+**样片：《大熊猫》** · 10 秒 · [视频](samples/31-engraving/sample.mp4) · [字幕](samples/31-engraving/sample.srt) · [素材来源](samples/31-engraving/CREDITS.txt)
+
+[![大熊猫](samples/31-engraving/poster.jpg)](samples/31-engraving/sample.mp4)
+
+### 32 · 丝印旅行海报（Silkscreen Travel Poster）
+
+丝印旅行海报：几块平涂色版叠印、几何化的风景和大号标题，复古旅游海报的样子。
+
+**样片：《哈尔滨冰雪》** · 10 秒 · [视频](samples/32-silkscreen-poster/sample.mp4) · [字幕](samples/32-silkscreen-poster/sample.srt) · [素材来源](samples/32-silkscreen-poster/CREDITS.txt)
+
+[![哈尔滨冰雪](samples/32-silkscreen-poster/poster.jpg)](samples/32-silkscreen-poster/sample.mp4)
+
+### 33 · 刮版画长镜头（Scratchboard Long Take）
+
+刮版画长镜头：黑底刮出白线的版画质感，镜头一镜到底，在画里穿行。
+
+**样片：《雪山上的雪豹》** · 10 秒 · [视频](samples/33-printed-long-take/sample.mp4) · [字幕](samples/33-printed-long-take/sample.srt) · [素材来源](samples/33-printed-long-take/CREDITS.txt)
+
+[![雪山上的雪豹](samples/33-printed-long-take/poster.jpg)](samples/33-printed-long-take/sample.mp4)
+
+### 34 · 波普艺术（Pop Art）
+
+波普艺术：重复排列的商品图、高饱和色块、粗网点和漫画式拟声字。
+
+**样片：《奶糖》** · 10 秒 · [视频](samples/34-pop-art/sample.mp4) · [字幕](samples/34-pop-art/sample.srt) · [素材来源](samples/34-pop-art/CREDITS.txt)
+
+[![奶糖](samples/34-pop-art/poster.jpg)](samples/34-pop-art/sample.mp4)
+
+### 35 · 复古版画拼贴（Vintage Engraving Collage）
+
+复古版画拼贴：旧版画、邮票、信封和撕纸边拼在一起，像一本旧剪贴簿。
+
+**样片：《第一张邮票》** · 10 秒 · [视频](samples/35-vintage-collage/sample.mp4) · [字幕](samples/35-vintage-collage/sample.srt) · [素材来源](samples/35-vintage-collage/CREDITS.txt)
+
+[![第一张邮票](samples/35-vintage-collage/poster.jpg)](samples/35-vintage-collage/sample.mp4)
+
+## 平面排版
+
+### 36 · 瑞士动态排版（Swiss Motion Graphics）
+
+瑞士动态排版：严格的网格、无衬线字体、大号数字和极少的强调色，靠排版本身讲信息。
+
+**样片：《元素周期表》** · 10 秒 · [视频](samples/36-swiss-motion/sample.mp4) · [字幕](samples/36-swiss-motion/sample.srt) · [素材来源](samples/36-swiss-motion/CREDITS.txt)
+
+[![元素周期表](samples/36-swiss-motion/poster.jpg)](samples/36-swiss-motion/sample.mp4)
+
+### 37 · 60s 间谍片头（60s Spy Title Sequence）
+
+60 年代间谍片头：四色剪纸、斜线切割的转场、字母当布景，配爵士大乐队。
+
+**样片：《外卖小哥的秘密任务》** · 10 秒 · [视频](samples/37-spy-titles/sample.mp4) · [字幕](samples/37-spy-titles/sample.srt) · [素材来源](samples/37-spy-titles/CREDITS.txt)
+
+[![外卖小哥的秘密任务](samples/37-spy-titles/poster.jpg)](samples/37-spy-titles/sample.mp4)
+
+## 线稿图解
+
+### 51 · 流水线图解（Assembly-Line Diagram）
+
+流水线图解：把一个过程画成工厂流水线，原料在传送带上一站站被加工。
+
+**样片：《一口米饭怎么变成能量》** · 33 秒 · [视频](samples/51-assembly-line-diagram/sample.mp4) · [字幕](samples/51-assembly-line-diagram/sample.srt) · [素材来源](samples/51-assembly-line-diagram/CREDITS.txt)
+
+[![一口米饭怎么变成能量](samples/51-assembly-line-diagram/poster.jpg)](samples/51-assembly-line-diagram/sample.mp4)
+
+## 电子游戏
+
+### 58 · 16-bit 像素 RPG（16-bit Pixel RPG）
+
+16-bit 像素 RPG：把日常小事做成一款老式角色扮演游戏，有对话框、菜单和升级音效。
+
+**样片：《第一次买菜》** · 30 秒 · [视频](samples/58-pixel-rpg/sample.mp4) · [字幕](samples/58-pixel-rpg/sample.srt) · [素材来源](samples/58-pixel-rpg/CREDITS.txt)
+
+[![第一次买菜](samples/58-pixel-rpg/poster.jpg)](samples/58-pixel-rpg/sample.mp4)
+
+### 59 · 2.5D 像素（2.5D Pixel Art）
+
+2.5D 像素：像素小人放在立体场景里，加移轴景深和柔和光影。
+
+**样片：《认知提升》** · 32 秒 · [视频](samples/59-hd-2d/sample.mp4) · [字幕](samples/59-hd-2d/sample.srt) · [素材来源](samples/59-hd-2d/CREDITS.txt)
+
+[![认知提升](samples/59-hd-2d/poster.jpg)](samples/59-hd-2d/sample.mp4)
+
+## 屏幕界面
+
+### 68 · 像素小人录屏（Mascot Screencast）
+
+像素小人录屏：一个 App 的屏幕录制，由一个小吉祥物在界面上走来走去做演示。
+
+**样片：《小事》** · 30 秒 · [视频](samples/68-living-screencast/sample.mp4) · [字幕](samples/68-living-screencast/sample.srt) · [素材来源](samples/68-living-screencast/CREDITS.txt)
+
+[![小事](samples/68-living-screencast/poster.jpg)](samples/68-living-screencast/sample.mp4)
+
+## 立体微缩
+
+### 80 · 移轴微缩（Tilt-Shift Miniature）
+
+移轴微缩：真实场景拍成玩具模型的样子，中间清楚、上下虚化，加延时摄影。
+
+**样片：《快递从下单到你家》** · 30 秒 · [视频](samples/80-tilt-shift/sample.mp4) · [字幕](samples/80-tilt-shift/sample.srt) · [素材来源](samples/80-tilt-shift/CREDITS.txt)
+
+[![快递从下单到你家](samples/80-tilt-shift/poster.jpg)](samples/80-tilt-shift/sample.mp4)
+
+### 83 · 孟菲斯微缩景观（Memphis Diorama）
+
+孟菲斯微缩景观：粉彩色块和几何花纹组成的桌面小岛，镜头在各个场景之间移动。
+
+**样片：《一杯奶茶怎么来的》** · 30 秒 · [视频](samples/83-memphis-diorama/sample.mp4) · [字幕](samples/83-memphis-diorama/sample.srt) · [素材来源](samples/83-memphis-diorama/CREDITS.txt)
+
+[![一杯奶茶怎么来的](samples/83-memphis-diorama/poster.jpg)](samples/83-memphis-diorama/sample.mp4)
+
+## 仪器实证
+
+### 86 · 卫星简报（Satellite Briefing）
+
+卫星简报：用真实卫星影像推近地面，配坐标、比例尺和情报简报式的标注。
+
+**样片：《三峡大坝有多大》** · 32 秒 · [视频](samples/86-satellite-briefing/sample.mp4) · [字幕](samples/86-satellite-briefing/sample.srt) · [素材来源](samples/86-satellite-briefing/CREDITS.txt)
+
+[![三峡大坝有多大](samples/86-satellite-briefing/poster.jpg)](samples/86-satellite-briefing/sample.mp4)
+
+### 89 · 显微镜下（Under the Microscope）
+
+显微镜下：在真实显微照片上移动视野、调焦，加刻度尺和标注讲解看到的东西。
+
+**样片：《一滴血里有什么》** · 36 秒 · [视频](samples/89-microscope/sample.mp4) · [字幕](samples/89-microscope/sample.srt) · [素材来源](samples/89-microscope/CREDITS.txt)
+
+[![一滴血里有什么](samples/89-microscope/poster.jpg)](samples/89-microscope/sample.mp4)
+
+## 数据地图
+
+### 98 · 立体地图解说（3D Map Explainer）
+
+立体地图解说：带地形起伏的三维地图，镜头飞行、剖面和标注，把地理原因讲清楚。
+
+**样片：《为什么珠峰在这里》** · 36 秒 · [视频](samples/98-map-explainer/sample.mp4) · [字幕](samples/98-map-explainer/sample.srt) · [素材来源](samples/98-map-explainer/CREDITS.txt)
+
+[![为什么珠峰在这里](samples/98-map-explainer/poster.jpg)](samples/98-map-explainer/sample.mp4)
+
+---
+
+## 授权说明
+
+- 视频由本仓库作者用 Lemo-Opuscar 制作；风格库的许可写明用它做的影片归制作者所有。
+- 影片里用到的第三方素材（CC BY 乐器采样、卫星影像、NASA 和 CDC 的公有领域素材等）按各自的授权使用，详见每个样片的 `CREDITS.txt`。
+- 风格简介是本仓库自己写的概括，不是风格库文档原文。

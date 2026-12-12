@@ -1,0 +1,6 @@
+《大熊猫》 · Copperplate Engraving · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Copperplate Engraving.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: glass, harpsichord.
+  Samples (CC0): FreePats project (freepats.zenvoid.org), Versilian Community Sample Library (Versilian Studios)

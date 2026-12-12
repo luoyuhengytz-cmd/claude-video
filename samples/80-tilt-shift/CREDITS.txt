@@ -1,0 +1,5 @@
+《快递从下单到你家》 · Tilt-Shift Miniature style · 30 s sample
+Places, vehicles, staging and score: original for this film; no real places, brands or logos.
+Engine: post.js (tilt-shift band + depth of field, grade), sky.js, geo.js and the facade material from city.js, from the Lemo-Opuscar library's tilt-shift demo.
+Voice: MiniMax speech synthesis (speech-2.8-hd, "Chinese (Mandarin)_Sincere_Adult", speed 0.95), generated with the user's own MiniMax account.
+Instrument samples: see out/instruments.txt. Fonts (OFL): Noto Sans SC (subset), JetBrains Mono.

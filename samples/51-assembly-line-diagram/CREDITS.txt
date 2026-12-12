@@ -1,0 +1,6 @@
+《一口米饭怎么变成能量》 Assembly-Line Diagram sample — credits
+All drawing: vector, generated in code (film.js; primitives in lib.js from the library's assembly-line-diagram style)
+Fonts (SIL OFL 1.1): Big Shoulders Display; Archivo; Noto Sans SC (subsets)
+Voice: MiniMax TTS, voice "Chinese (Mandarin)_Sincere_Adult"
+Music & sound: mix.py; sampled instruments listed in out/instruments.txt
+Facts: FACTS.md

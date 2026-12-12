@@ -1,0 +1,5 @@
+Footage and sound: NASA (public domain / not copyrighted under NASA media guidelines), Artemis I launch, 16 Nov 2022, from images.nasa.gov:
+- CAM 1 + native commentary: "Artemis I Isolated Launch Views" (KSC-20221116-MH-AJN01-0001), flag shot segment, source 67.75–78.35 s; synced by the in-shot countdown clock (T0 = source 74.75 s, read every 1/6 s); the clock is cropped out.
+- CAM 2: "Artemis I Launch (Press Site)" CU tracking, source 38.6–49.2 s; aligned on core-stage engine start (first brightening at source 39.2 s = T−6.36 s), ±0.3 s.
+- CAM 3: "Mission Control Houston During Artemis I Launch" (jsc2022m000284), source 238.5–249.1 s; same minutes, not frame-synced (badge on screen).
+Fonts: Barlow Condensed, IBM Plex Mono, Noto Sans SC (SIL OFL). Score: sampled instruments (CC0, core/audio). Transcript: faster-whisper on the native audio, checked by ear-free word timing.

@@ -1,0 +1,5 @@
+《一杯奶茶怎么来的》 · Memphis Diorama style · 30 s sample
+Place, models, staging and score: original for this film.
+Engine: memphis.js (flat Memphis material, halftone shade, outline pass, grainy frame) from the Lemo-Opuscar library's Memphis diorama demo.
+Voice: MiniMax speech synthesis (speech-2.8-hd, "Chinese (Mandarin)_Warm_Girl"), generated with the user's own MiniMax account.
+Instrument samples: see out/instruments.txt. Fonts (OFL): Noto Sans SC (subset), Inter.

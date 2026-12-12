@@ -1,0 +1,7 @@
+《外卖小哥的秘密任务》 · 60s Spy Title Sequence · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: 60s Spy Title Sequence.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: claves, drum_kit, electric_guitar, jazz_bass, snare2, trombone, trombone_stac, trumpet, trumpet_stac, upright, vibraphone, world_perc.
+  Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Samples (CC0): FreePats project (freepats.zenvoid.org), Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)

@@ -1,0 +1,5 @@
+《小事》 · Mascot Screencast style · 30 s sample
+App 「小事」 and mascot 小橘: fictional, designed and drawn in code for this film.
+Engine ideas (actor segments, DOM-anchored mascot, cursor, HUD) adapted from the Lemo-Opuscar library's screencast demo.
+Voice: MiniMax speech synthesis (speech-2.8-hd, "Chinese (Mandarin)_Gentle_Youth"), generated with the user's own MiniMax account.
+Instrument samples: see out/instruments.txt. Fonts (OFL): Inter, Noto Sans SC, Noto Serif SC (subsets).

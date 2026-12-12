@@ -1,0 +1,5 @@
+《认知提升》 · 2.5D Pixel Art style · 31.5 s sample
+Story, script, set and character staging: original for this film. Not connected to or endorsed by Square Enix.
+Engine: pixel textures, sprites, post (tilt-shift DOF, bloom, grade) adapted from the Lemo-Opuscar library's 2.5D pixel demo.
+Voice: MiniMax speech synthesis (speech-2.8-hd, "Chinese (Mandarin)_Wise_Women", speed 0.88), generated with the user's own MiniMax account.
+Instrument samples: see out/instruments.txt. Font (OFL): Noto Serif SC (subset).

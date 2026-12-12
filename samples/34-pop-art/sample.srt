@@ -1,0 +1,9 @@
+1
+00:00:02,700 --> 00:00:05,979
+同一颗奶糖，印满一整面墙。
+One milk candy, printed across a whole wall.
+
+2
+00:00:06,400 --> 00:00:10,000
+剥开糖纸，里面那层薄纸，可以直接吃。
+Unwrap it: the thin inner paper is edible.

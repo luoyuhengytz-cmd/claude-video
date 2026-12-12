@@ -1,0 +1,16 @@
+《三峡大坝有多大》 Satellite Briefing sample — credits
+
+Imagery
+- Contains modified Copernicus Sentinel data 2025–2026 (Sentinel-2 L2A: S2B 2026-01-09 T49RDQ/T49RDP; S2A 2025-12-27 T49REQ/T49REP; S2B 2025-12-27 R075 T49REQ/T49REP), accessed via Microsoft Planetary Computer. Every request URL: assets/raw/manifest.jsonl
+- NASA Blue Marble: Next Generation (public domain), via NASA GIBS WMS
+Vectors
+- Natural Earth 1:10m rivers_lake_centerlines (public domain), Chang Jiang
+Fonts (SIL OFL 1.1, licences in fonts/)
+- Barlow Condensed; IBM Plex Mono; Noto Sans SC; Noto Serif SC (subset)
+Voice
+- MiniMax TTS speech-2.8-hd, voice "Chinese (Mandarin)_Reliable_Executive"
+Music & sound
+- Synthesised in mix.py (FM pings, pulse bass, saw pads, noise); sampled instruments listed in out/instruments.txt
+Facts
+- FACTS.md
+- Landsat 5 TM Collection 2 Level-2, 5 Dec 1990 (WRS-2 125/038, 125/039), courtesy of the U.S. Geological Survey (public domain), via Microsoft Planetary Computer

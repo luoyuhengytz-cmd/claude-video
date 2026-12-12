@@ -1,0 +1,3 @@
+Micrograph: CDC Public Health Image Library #18906 (CDC / Dr. F. Gilbert, 1972), public domain. Arrowhead annotation removed.
+Fonts: Barlow Condensed, IBM Plex Mono, Noto Sans SC, Noto Serif SC (SIL OFL). Sampled instruments: see core/audio/INSTRUMENTS.md.
+Voice: MiniMax TTS, generated with the user's own account.

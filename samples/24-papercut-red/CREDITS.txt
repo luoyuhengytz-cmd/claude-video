@@ -1,0 +1,6 @@
+《嫦娥奔月》 · Red Paper-cut · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Red Paper-cut.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: dan_tranh, dan_tranh_trem, erhu, flute, frame_drum, glass, glockenspiel, gong, woodblock.
+  Samples (CC0): FreePats project (freepats.zenvoid.org), Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)

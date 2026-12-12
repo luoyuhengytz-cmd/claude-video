@@ -1,0 +1,5 @@
+《第一次买菜》 · 16-bit Pixel RPG style · 30 s sample
+Story, scenes, menus and the chip score: original for this film; no existing game names, characters, UI, melodies or sounds.
+Engine: px.js, ui.js, sprites.js (rig), portraits.js, scenes.js from the Lemo-Opuscar library's pixel RPG demo; zh.js new for Chinese text.
+Chinese pixel font: Cubic 11 (俐方體11號) by ACh-K, free licence — fonts/LICENSE-Cubic11.txt
+Voice: MiniMax speech synthesis (speech-2.8-hd, "Chinese (Mandarin)_Straightforward_Boy"), generated with the user's own MiniMax account.

@@ -1,0 +1,6 @@
+《哈尔滨冰雪》 · Silkscreen Travel Poster · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Silkscreen Travel Poster.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: accordion, cajon, glockenspiel, guitar_nylon, sleighbells, upright.
+  Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)

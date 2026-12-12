@@ -1,0 +1,9 @@
+《为什么珠峰在这里》 3D Map Explainer sample — credits
+Elevation: AWS Terrain Tiles (Mapzen/Tilezen terrarium; SRTM, GMTED and others), free with attribution; z11 (Everest) and z8 (region)
+Imagery: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (CC BY 4.0, contains modified Copernicus Sentinel data 2016), z12 around Everest and the globe mosaic
+Imagery: NASA Blue Marble: Next Generation via NASA GIBS (public domain), the region backdrop
+Every download: raw/manifest.jsonl
+Fonts (SIL OFL 1.1): Barlow Condensed; Noto Sans SC (subset)
+Voice: MiniMax TTS, voice "Chinese (Mandarin)_Gentleman"
+Music & sound: synthesised in mix.py; sampled instruments listed in out/instruments.txt
+Facts: FACTS.md
