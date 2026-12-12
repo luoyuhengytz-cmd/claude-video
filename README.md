@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **28 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **29 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -163,6 +163,14 @@
 **样片：《外卖小哥的秘密任务》** · 10 秒 · [视频](samples/37-spy-titles/sample.mp4) · [字幕](samples/37-spy-titles/sample.srt) · [素材来源](samples/37-spy-titles/CREDITS.txt)
 
 [![外卖小哥的秘密任务](samples/37-spy-titles/poster.jpg)](samples/37-spy-titles/sample.mp4)
+
+### 38 · 装饰艺术（Art Deco）
+
+装饰艺术：黑漆底上的金色刻线、喷枪质感的立体块面和放射状日出纹，构图永远对称于中轴，灯光一盏盏数着亮起。
+
+**样片：《帝国大厦410天建成》** · 10 秒 · [视频](samples/38-art-deco/sample.mp4) · [字幕](samples/38-art-deco/sample.srt) · [素材来源](samples/38-art-deco/CREDITS.txt)
+
+[![帝国大厦410天建成](samples/38-art-deco/poster.jpg)](samples/38-art-deco/sample.mp4)
 
 ## 线稿图解
 
