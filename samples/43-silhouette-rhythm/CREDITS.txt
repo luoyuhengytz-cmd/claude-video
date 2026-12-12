@@ -1,0 +1,7 @@
+《一群白鹤起飞》 · Silhouette Rhythm · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Silhouette Rhythm.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: cellos, claps, drum_kit, glockenspiel, kalimba, log_drum, marimba, shaker, upright, vibraphone_bowed, violins.
+  Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
