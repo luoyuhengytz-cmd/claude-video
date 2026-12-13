@@ -1,0 +1,7 @@
+《秦灭六国》 · Comic History Cartoon · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Comic History Cartoon.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: clarinet, clarinet_stac, horn, horn_stac, timpani, trombone, trombone_stac, tuba, tuba_stac, violins_pizz, xylophone.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Puppet part sheets: generated with OpenAI image generation via the Codex CLI (user's own account). Map: Natural Earth 1:50m land and rivers (public domain), no modern borders; Warring States territories hand-traced, approximate. Fonts: IM Fell, Old Standard TT, Lilita One, ZCOOL KuaiLe, Noto Serif SC (OFL).

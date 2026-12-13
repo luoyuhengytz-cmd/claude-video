@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **39 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **40 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -261,6 +261,16 @@
 **样片：《一口米饭怎么变成能量》** · 33 秒 · [视频](samples/51-assembly-line-diagram/sample.mp4) · [字幕](samples/51-assembly-line-diagram/sample.srt) · [素材来源](samples/51-assembly-line-diagram/CREDITS.txt)
 
 [![一口米饭怎么变成能量](samples/51-assembly-line-diagram/poster.jpg)](samples/51-assembly-line-diagram/sample.mp4)
+
+## 卡通动画
+
+### 56 · 搞笑历史卡通（Comic History Cartoon）
+
+搞笑历史卡通：铜钉关节的纸偶代表各方势力，站在一张老印刷地图上，谁拿下一块地就剪一片纸拍上去；纸偶部件用 AI 生图，地图和动画都是代码。
+
+**样片：《秦灭六国》** · 10 秒 · [视频](samples/56-comic-history/sample.mp4) · [字幕](samples/56-comic-history/sample.srt) · [素材来源](samples/56-comic-history/CREDITS.txt)
+
+[![秦灭六国](samples/56-comic-history/poster.jpg)](samples/56-comic-history/sample.mp4)
 
 ## 电子游戏
 
