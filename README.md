@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **35 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **36 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -221,6 +221,14 @@
 **样片：《赵州桥为什么千年不倒》** · 10 秒 · [视频](samples/44-blueprint/sample.mp4) · [字幕](samples/44-blueprint/sample.srt) · [素材来源](samples/44-blueprint/CREDITS.txt)
 
 [![赵州桥为什么千年不倒](samples/44-blueprint/poster.jpg)](samples/44-blueprint/sample.mp4)
+
+### 45 · 等距信息图（Isometric Infographic）
+
+等距信息图：浮在浅色底上的等距小方块世界，每个面三种色调，标注针、剖切线和路线线条都画进画面，数字用一排排图标拼出来。
+
+**样片：《一座风电场怎么发电》** · 10 秒 · [视频](samples/45-iso-infographic/sample.mp4) · [字幕](samples/45-iso-infographic/sample.srt) · [素材来源](samples/45-iso-infographic/CREDITS.txt)
+
+[![一座风电场怎么发电](samples/45-iso-infographic/poster.jpg)](samples/45-iso-infographic/sample.mp4)
 
 ### 51 · 流水线图解（Assembly-Line Diagram）
 

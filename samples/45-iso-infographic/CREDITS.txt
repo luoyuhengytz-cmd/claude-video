@@ -1,0 +1,6 @@
+《一座风电场怎么发电》 · Isometric Infographic · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Isometric Infographic.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: contrabass_pizz, glockenspiel, kalimba, marimba, vibraphone, woodblock.
+  Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
