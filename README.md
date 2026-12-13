@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **38 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **39 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -245,6 +245,14 @@
 **样片：《打火机怎么点着》** · 10 秒 · [视频](samples/47-hardcore-info/sample.mp4) · [字幕](samples/47-hardcore-info/sample.srt) · [素材来源](samples/47-hardcore-info/CREDITS.txt)
 
 [![打火机怎么点着](samples/47-hardcore-info/poster.jpg)](samples/47-hardcore-info/sample.mp4)
+
+### 48 · 分色机械图解（Color-Coded Mechanism）
+
+分色机械图解：像解剖图一样给机器的每套系统染一种颜色（黄色动力、绿色传动、紫色控制），零件按真实齿比转动，屏幕上的数字都从模型算出来。
+
+**样片：《自行车变速》** · 10 秒 · [视频](samples/48-precise-mechanism/sample.mp4) · [字幕](samples/48-precise-mechanism/sample.srt) · [素材来源](samples/48-precise-mechanism/CREDITS.txt)
+
+[![自行车变速](samples/48-precise-mechanism/poster.jpg)](samples/48-precise-mechanism/sample.mp4)
 
 ### 51 · 流水线图解（Assembly-Line Diagram）
 

@@ -1,0 +1,7 @@
+《自行车变速》 · Color-Coded Mechanism · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Color-Coded Mechanism.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: cellos_pizz, glockenspiel, harp, marimba, vibraphone, vibraphone_bowed.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Geometry: a generic illustrative bicycle drivetrain; tooth counts chosen for teaching (42T; 14/18/23/28T). See FACTS.md in the film project.

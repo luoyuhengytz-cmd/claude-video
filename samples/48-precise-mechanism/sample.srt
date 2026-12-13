@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:02,450
+脚踩一圈，后轮转几圈？
+One turn of the pedals: how many turns of the wheel?
+
+2
+00:00:02,500 --> 00:00:05,700
+前面四十二齿，后面十四齿：转三圈。
+42 teeth up front, 14 at the back: three turns.
+
+3
+00:00:05,750 --> 00:00:09,950
+拨链器一推，换到二十八齿：只转一圈半，更省力。
+The derailleur pushes the chain to 28 teeth: one and a half turns, and easier to push.
