@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **36 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **37 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -229,6 +229,14 @@
 **样片：《一座风电场怎么发电》** · 10 秒 · [视频](samples/45-iso-infographic/sample.mp4) · [字幕](samples/45-iso-infographic/sample.srt) · [素材来源](samples/45-iso-infographic/CREDITS.txt)
 
 [![一座风电场怎么发电](samples/45-iso-infographic/poster.jpg)](samples/45-iso-infographic/sample.mp4)
+
+### 46 · 产品拆解（Exploded Teardown）
+
+产品拆解：深灰影棚里的写实材质渲染，零件沿一根轴线依次飞散成爆炸图，带编号引线和透视尺寸线，展示一次真实的机械动作后再合拢。
+
+**样片：《一支自动铅笔》** · 10 秒 · [视频](samples/46-teardown/sample.mp4) · [字幕](samples/46-teardown/sample.srt) · [素材来源](samples/46-teardown/CREDITS.txt)
+
+[![一支自动铅笔](samples/46-teardown/poster.jpg)](samples/46-teardown/sample.mp4)
 
 ### 51 · 流水线图解（Assembly-Line Diagram）
 

@@ -1,0 +1,8 @@
+《一支自动铅笔》 · Exploded Teardown · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Exploded Teardown.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: drum_kit, electric_bass, glass, glockenspiel, marimba, vibraphone, vibraphone_bowed.
+  Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Samples (CC0): FreePats project (freepats.zenvoid.org), Versilian Community Sample Library (Versilian Studios)
+Geometry: a generic illustrative model (not a specific product). Lead size per ISO 9177-2 (0.5 mm x 60 mm). See FACTS.md in the film project.
