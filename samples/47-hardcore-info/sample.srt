@@ -1,0 +1,14 @@
+1
+00:00:00,300 --> 00:00:02,450
+打火机，是怎么点着的？
+How does a lighter catch fire?
+
+2
+00:00:02,500 --> 00:00:05,900
+剖开看：罐子里是加压的液态丁烷。
+Cut open: the tank holds liquid butane under pressure.
+
+3
+00:00:05,950 --> 00:00:09,950
+按下压杆，气体喷出，火石的火花一点就着。
+Press the lever, gas rushes out, and a spark from the flint lights it.
