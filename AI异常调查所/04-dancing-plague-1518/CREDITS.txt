@@ -1,0 +1,11 @@
+《1518 跳舞瘟疫》 · AI异常调查所 · 1930s Rubber Hose Cartoon · 正片 (60 s)
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: 1930s Rubber Hose Cartoon.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account (radio-announcer processing).
+Fonts: Noto Serif CJK (SIL Open Font License).
+Sampled instruments:
+  Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+History: dancing plague of Strasbourg, July–September 1518. The number of dancers and deaths is disputed; the mass-psychogenic-illness
+explanation is John Waller's; ergot poisoning and religious explanations are alternatives. Sources consulted: Public Domain Review,
+"The Dancing Plague of 1518"; National Geographic; Popular Science; Wikipedia "Dancing plague of 1518".
+Characters are cartoon inventions; no historical likeness is intended.
