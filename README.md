@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **44 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **45 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -39,6 +39,14 @@
 [![今年高考报名1290万人](samples/08-news-package/poster.jpg)](samples/08-news-package/sample.mp4)
 
 ## 传统工艺
+
+### 21 · 中国水墨（Chinese Ink Wash）
+
+中国水墨：宣纸上只有墨的五种浓淡和一方朱印，大片留白，东西一笔一笔“画”出来，墨在纸上洇开。
+
+**样片：《茶要等》** · 10 秒 · [视频](samples/21-ink-wash/sample.mp4) · [字幕](samples/21-ink-wash/sample.srt) · [素材来源](samples/21-ink-wash/CREDITS.txt)
+
+[![茶要等](samples/21-ink-wash/poster.jpg)](samples/21-ink-wash/sample.mp4)
 
 ### 23 · 浮世绘（Ukiyo-e）
 
