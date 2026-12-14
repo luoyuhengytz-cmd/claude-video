@@ -386,6 +386,14 @@
 
 [![百慕大三角](AI异常调查所/02-bermuda-triangle/poster.jpg)](AI异常调查所/02-bermuda-triangle/sample.mp4)
 
+### 案卷 03 · Wow! 信号（62 · CRT 字符终端）
+
+琥珀色终端开机，1977 年的射电打印纸滚动停下，`6EQUJ5` 被反白圈出并打上“WOW!”；AI 检索档案后，这六个字符散成粒子，重组成一团被磁星耀斑点亮的氢气云（2024 年的新假说）。全片画面都由真实字符拼成。
+
+**样片：《Wow! 信号》** · 11 秒 · [视频](AI异常调查所/03-wow-signal/sample.mp4) · [字幕](AI异常调查所/03-wow-signal/sample.srt) · [素材来源](AI异常调查所/03-wow-signal/CREDITS.txt)
+
+[![Wow! 信号](AI异常调查所/03-wow-signal/poster.jpg)](AI异常调查所/03-wow-signal/sample.mp4)
+
 ---
 
 ## 授权说明

@@ -1,0 +1,7 @@
+《Wow! 信号》 · AI异常调查所 · CRT ASCII Terminal · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: CRT ASCII Terminal.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account (processed as a machine voice).
+Fonts: VT323 by Peter Hull, Noto Sans CJK (SIL Open Font License).
+Score and sound effects: synthesized in code (no samples).
+The printout on screen is a stylised recreation, not the original Big Ear record.
+Facts: Méndez, Ortiz Ceballos & Zuluaga, "Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal", arXiv:2408.08513 (2024, preprint, a hypothesis); Universe Today / Phys.org coverage (Aug 2024).
