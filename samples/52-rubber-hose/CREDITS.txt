@@ -1,0 +1,7 @@
+《牙刷大战蛀牙》 · 1930s Rubber Hose Cartoon · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: 1930s Rubber Hose Cartoon.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: ZCOOL XiaoWei (Google Fonts, SIL Open Font License).
+Sampled instruments: bass_drum, clarinet, clarinet_stac, clash, crash, snare, snare2, trombone, trumpet, trumpet_mute, trumpet_stac, tuba_stac, upright, xylophone; banjo from a physical model (core/audio/pluck.py).
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Tag at the end: "Shave and a Haircut" (traditional, public domain). Everything else (cast, mouth set, score, foley) drawn and synthesised in code.

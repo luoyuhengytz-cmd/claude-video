@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **42 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **43 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -279,6 +279,14 @@
 [![一口米饭怎么变成能量](samples/51-assembly-line-diagram/poster.jpg)](samples/51-assembly-line-diagram/sample.mp4)
 
 ## 卡通动画
+
+### 52 · 1930s 橡皮管卡通（1930s Rubber Hose Cartoon）
+
+1930s 橡皮管卡通：黑白老动画，手脚像橡皮管一样软，四指白手套、饼切眼，万物跟着爵士乐一起呼吸；4:3 胶片画框，带划痕和闪烁。
+
+**样片：《牙刷大战蛀牙》** · 10 秒 · [视频](samples/52-rubber-hose/sample.mp4) · [字幕](samples/52-rubber-hose/sample.srt) · [素材来源](samples/52-rubber-hose/CREDITS.txt)
+
+[![牙刷大战蛀牙](samples/52-rubber-hose/poster.jpg)](samples/52-rubber-hose/sample.mp4)
 
 ### 56 · 搞笑历史卡通（Comic History Cartoon）
 
