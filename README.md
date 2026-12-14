@@ -362,6 +362,18 @@
 
 [![为什么珠峰在这里](samples/98-map-explainer/poster.jpg)](samples/98-map-explainer/sample.mp4)
 
+## AI异常调查所
+
+账号「AI异常调查所」的栏目样片：用 29 号网点档案风格，把 AI 的各种怪毛病拍成一份份调查案卷。
+
+### 案卷 01 · 过度道歉案
+
+AI 助手被立案调查：用户只说了句“今天天气不错”，它一天道歉两千三百次；当庭宣判时，它又说了一次“抱歉”。
+
+**样片：《过度道歉案》** · 10 秒 · [视频](AI异常调查所/01-over-apology/sample.mp4) · [字幕](AI异常调查所/01-over-apology/sample.srt) · [素材来源](AI异常调查所/01-over-apology/CREDITS.txt)
+
+[![过度道歉案](AI异常调查所/01-over-apology/poster.jpg)](AI异常调查所/01-over-apology/sample.mp4)
+
 ---
 
 ## 授权说明

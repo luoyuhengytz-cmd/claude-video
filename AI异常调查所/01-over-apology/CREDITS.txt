@@ -1,0 +1,5 @@
+《过度道歉案》 · AI异常调查所 · Halftone Dossier · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Halftone Dossier.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Score and sound effects: synthesized in code (no samples).
