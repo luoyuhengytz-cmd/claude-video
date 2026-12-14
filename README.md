@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **45 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **46 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -303,6 +303,14 @@
 **样片：《末班电车》** · 10 秒 · [视频](samples/53-cel-anime-80s/sample.mp4) · [字幕](samples/53-cel-anime-80s/sample.srt) · [素材来源](samples/53-cel-anime-80s/CREDITS.txt)
 
 [![末班电车](samples/53-cel-anime-80s/poster.jpg)](samples/53-cel-anime-80s/sample.mp4)
+
+### 54 · 科幻情景喜剧卡通（Sci-Fi Sitcom Toon）
+
+科幻情景喜剧卡通：成人向的科幻搞笑动画，粗黑线条一直在微微抖动，平涂上色，一个面瘫一个慌张的搭档，靠对话和反应镜头出笑点。
+
+**样片：《月亮跟着我》** · 10 秒 · [视频](samples/54-scifi-toon/sample.mp4) · [字幕](samples/54-scifi-toon/sample.srt) · [素材来源](samples/54-scifi-toon/CREDITS.txt)
+
+[![月亮跟着我](samples/54-scifi-toon/poster.jpg)](samples/54-scifi-toon/sample.mp4)
 
 ### 56 · 搞笑历史卡通（Comic History Cartoon）
 
