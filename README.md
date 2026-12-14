@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **43 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **44 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -288,6 +288,14 @@
 
 [![牙刷大战蛀牙](samples/52-rubber-hose/poster.jpg)](samples/52-rubber-hose/sample.mp4)
 
+### 53 · 80 年代赛璐璐动画（80s Cel Anime）
+
+80 年代赛璐璐动画：老式日本动画片的手绘平涂人物，配喷绘的霓虹夜景和会发光的灯牌，像在老电视上放录像带（有扫描线、开机效果）。
+
+**样片：《末班电车》** · 10 秒 · [视频](samples/53-cel-anime-80s/sample.mp4) · [字幕](samples/53-cel-anime-80s/sample.srt) · [素材来源](samples/53-cel-anime-80s/CREDITS.txt)
+
+[![末班电车](samples/53-cel-anime-80s/poster.jpg)](samples/53-cel-anime-80s/sample.mp4)
+
 ### 56 · 搞笑历史卡通（Comic History Cartoon）
 
 搞笑历史卡通：铜钉关节的纸偶代表各方势力，站在一张老印刷地图上，谁拿下一块地就剪一片纸拍上去；纸偶部件用 AI 生图，地图和动画都是代码。
@@ -369,18 +377,6 @@
 **样片：《为什么珠峰在这里》** · 36 秒 · [视频](samples/98-map-explainer/sample.mp4) · [字幕](samples/98-map-explainer/sample.srt) · [素材来源](samples/98-map-explainer/CREDITS.txt)
 
 [![为什么珠峰在这里](samples/98-map-explainer/poster.jpg)](samples/98-map-explainer/sample.mp4)
-
-## AI异常调查所
-
-账号「AI异常调查所」的栏目样片：用 29 号网点档案风格，把 AI 的各种怪毛病拍成一份份调查案卷。
-
-### 案卷 01 · 过度道歉案
-
-AI 助手被立案调查：用户只说了句“今天天气不错”，它一天道歉两千三百次；当庭宣判时，它又说了一次“抱歉”。
-
-**样片：《过度道歉案》** · 10 秒 · [视频](AI异常调查所/01-over-apology/sample.mp4) · [字幕](AI异常调查所/01-over-apology/sample.srt) · [素材来源](AI异常调查所/01-over-apology/CREDITS.txt)
-
-[![过度道歉案](AI异常调查所/01-over-apology/poster.jpg)](AI异常调查所/01-over-apology/sample.mp4)
 
 ---
 

@@ -1,0 +1,6 @@
+《末班电车》 · 80s Cel Anime · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: 80s Cel Anime.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account (platform announcement + the girl).
+Fonts: Noto Sans SC (SIL Open Font License).
+Music: original city-pop score synthesised in numpy (FM e-piano, slap bass, synth brass, drum machine), no samples.
+Everything on screen (characters, platform, train, city plates, CRT/videotape pass) drawn in code.
