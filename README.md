@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **40 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **41 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -253,6 +253,14 @@
 **样片：《自行车变速》** · 10 秒 · [视频](samples/48-precise-mechanism/sample.mp4) · [字幕](samples/48-precise-mechanism/sample.srt) · [素材来源](samples/48-precise-mechanism/CREDITS.txt)
 
 [![自行车变速](samples/48-precise-mechanism/poster.jpg)](samples/48-precise-mechanism/sample.mp4)
+
+### 49 · 说明书插画（Instruction Manual Art）
+
+说明书插画：像家具组装说明书一样的等轴测黑线图，没脸的小人，这一步新装上的东西是黄色的，靠步骤号、箭头、放大镜讲清一件事。
+
+**样片：《怎么套被罩》** · 10 秒 · [视频](samples/49-instruction-manual/sample.mp4) · [字幕](samples/49-instruction-manual/sample.srt) · [素材来源](samples/49-instruction-manual/CREDITS.txt)
+
+[![怎么套被罩](samples/49-instruction-manual/poster.jpg)](samples/49-instruction-manual/sample.mp4)
 
 ### 51 · 流水线图解（Assembly-Line Diagram）
 

@@ -1,0 +1,6 @@
+《怎么套被罩》 · Instruction Manual Art · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Instruction Manual Art.
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Google Fonts families (SIL Open Font License).
+Sampled instruments: cellos_pizz, glockenspiel, marimba, tubular_bells, vibraphone, violins_pizz.
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
