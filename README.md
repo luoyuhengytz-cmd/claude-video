@@ -378,6 +378,14 @@
 
 [![为什么珠峰在这里](samples/98-map-explainer/poster.jpg)](samples/98-map-explainer/sample.mp4)
 
+### 案卷 02 · 百慕大三角（52 · 1930s 橡皮管卡通）
+
+戴礼帽的收音机机器人侦探用放大镜查地球仪，再伸长橡皮管手臂翻出对比图：百慕大三角的失踪率并不比其他繁忙海域高，真凶是风暴和人为失误。黑白手绘、老胶片划痕、爵士乐队配乐。
+
+**样片：《百慕大三角》** · 10 秒 · [视频](AI异常调查所/02-bermuda-triangle/sample.mp4) · [字幕](AI异常调查所/02-bermuda-triangle/sample.srt) · [素材来源](AI异常调查所/02-bermuda-triangle/CREDITS.txt)
+
+[![百慕大三角](AI异常调查所/02-bermuda-triangle/poster.jpg)](AI异常调查所/02-bermuda-triangle/sample.mp4)
+
 ---
 
 ## 授权说明
