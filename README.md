@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **41 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **42 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -261,6 +261,14 @@
 **样片：《怎么套被罩》** · 10 秒 · [视频](samples/49-instruction-manual/sample.mp4) · [字幕](samples/49-instruction-manual/sample.srt) · [素材来源](samples/49-instruction-manual/CREDITS.txt)
 
 [![怎么套被罩](samples/49-instruction-manual/poster.jpg)](samples/49-instruction-manual/sample.mp4)
+
+### 50 · 笔式绘图仪（Pen Plotter）
+
+笔式绘图仪：桌上一台三维绘图仪用真笔一笔一笔画出图纸，抬笔、换笔都看得见，按真实速度画、中间跳剪；最后换红笔画出答案。
+
+**样片：《珠峰有多高》** · 10 秒 · [视频](samples/50-pen-plotter/sample.mp4) · [字幕](samples/50-pen-plotter/sample.srt) · [素材来源](samples/50-pen-plotter/CREDITS.txt)
+
+[![珠峰有多高](samples/50-pen-plotter/poster.jpg)](samples/50-pen-plotter/sample.mp4)
 
 ### 51 · 流水线图解（Assembly-Line Diagram）
 
