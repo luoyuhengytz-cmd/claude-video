@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **46 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **47 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -311,6 +311,14 @@
 **样片：《月亮跟着我》** · 10 秒 · [视频](samples/54-scifi-toon/sample.mp4) · [字幕](samples/54-scifi-toon/sample.srt) · [素材来源](samples/54-scifi-toon/CREDITS.txt)
 
 [![月亮跟着我](samples/54-scifi-toon/poster.jpg)](samples/54-scifi-toon/sample.mp4)
+
+### 55 · 50s 扁平卡通（Mid-century Cartoon）
+
+50s 扁平卡通：50 年代复古动画，人和东西都画成简单几何形，颜色印得和线条故意错开几个像素，背景只是一块平涂色块，配冷爵士，像老式科教片一样一步一步教你。
+
+**样片：《黄油面朝下》** · 10 秒 · [视频](samples/55-midcentury-toon/sample.mp4) · [字幕](samples/55-midcentury-toon/sample.srt) · [素材来源](samples/55-midcentury-toon/CREDITS.txt)
+
+[![黄油面朝下](samples/55-midcentury-toon/poster.jpg)](samples/55-midcentury-toon/sample.mp4)
 
 ### 56 · 搞笑历史卡通（Comic History Cartoon）
 
