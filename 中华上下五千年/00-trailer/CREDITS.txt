@@ -1,0 +1,7 @@
+《中华上下五千年》预告片 · Comic History Cartoon (56 · 搞笑历史卡通) · 112 s
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Comic History Cartoon (engine pieces from the style's demo, MIT).
+Puppet part sheets (华夏, the dynasty hats and props, the steppe rider, the 19th-century powers): generated with OpenAI image generation via the Codex CLI (user's own account). The puppets personify sides, not real people.
+Map: Natural Earth 1:50m land, rivers and lakes (public domain). No modern borders are drawn. Dynasty territories (夏 to 清) are hand-traced and approximate, for illustration only; margins of error are large, especially for early periods and frontier regions.
+Voice: MiniMax speech synthesis (speech-02-hd, voice "Chinese (Mandarin)_Humorous_Elder"), generated with the user's own MiniMax account.
+Music: original score rendered from sampled instruments (dan tranh, erhu, orchestra). Samples (CC0): Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios). Paper foley synthesized in code.
+Fonts: Noto Serif SC, ZCOOL KuaiLe, Ma Shan Zheng, Old Standard TT, IM Fell, Lilita One (SIL Open Font License 1.1).
