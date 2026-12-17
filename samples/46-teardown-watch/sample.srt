@@ -1,0 +1,14 @@
+1
+00:00:00,400 --> 00:00:02,628
+这是一块开源智能手表。
+This is an open-source smartwatch.
+
+2
+00:00:03,000 --> 00:00:05,127
+拆开，一共六层。
+Opened up, it comes in six layers.
+
+3
+00:00:05,600 --> 00:00:10,450
+主板中间这块，是它的大脑：一颗双核蓝牙芯片。
+The module in the middle is its brain: a dual-core Bluetooth chip.

@@ -2,7 +2,7 @@
 
 尝试各种风格的 vibe 视频。用 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 视频风格库，由 Claude 编写画面代码、配乐和配音（MiniMax）做成。
 
-目前共 **47 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
+目前共 **45 个样片**，按风格库编号排列。点海报即可打开视频；每个文件夹里有 `sample.mp4`（视频）、`sample.srt`（字幕，无旁白的没有）、`poster.jpg`（海报）和 `CREDITS.txt`（素材来源与授权）。
 
 ## 剪辑纪实
 
@@ -39,14 +39,6 @@
 [![今年高考报名1290万人](samples/08-news-package/poster.jpg)](samples/08-news-package/sample.mp4)
 
 ## 传统工艺
-
-### 21 · 中国水墨（Chinese Ink Wash）
-
-中国水墨：宣纸上只有墨的五种浓淡和一方朱印，大片留白，东西一笔一笔“画”出来，墨在纸上洇开。
-
-**样片：《茶要等》** · 10 秒 · [视频](samples/21-ink-wash/sample.mp4) · [字幕](samples/21-ink-wash/sample.srt) · [素材来源](samples/21-ink-wash/CREDITS.txt)
-
-[![茶要等](samples/21-ink-wash/poster.jpg)](samples/21-ink-wash/sample.mp4)
 
 ### 23 · 浮世绘（Ukiyo-e）
 
@@ -246,6 +238,14 @@
 
 [![一支自动铅笔](samples/46-teardown/poster.jpg)](samples/46-teardown/sample.mp4)
 
+### 46 · 产品拆解（Exploded Teardown）
+
+产品拆解：深灰影棚里的写实材质渲染，零件沿一根轴线依次飞散成爆炸图，带编号引线和透视尺寸线，展示一次真实的机械动作后再合拢。
+
+**样片：《一块开源智能手表》** · 10 秒 · [视频](samples/46-teardown-watch/sample.mp4) · [字幕](samples/46-teardown-watch/sample.srt) · [素材来源](samples/46-teardown-watch/CREDITS.txt)
+
+[![一块开源智能手表](samples/46-teardown-watch/poster.jpg)](samples/46-teardown-watch/sample.mp4)
+
 ### 47 · 线稿剖面图解（Line-Art Cutaway）
 
 线稿剖面图解：暖白方格纸上的黑色三维线稿，物体被剖面切开、带剖面线，编号引线挂在零件上；全片只有一种强调色，留给讲解的那条路径（这里是丁烷气体和火焰）。
@@ -303,22 +303,6 @@
 **样片：《末班电车》** · 10 秒 · [视频](samples/53-cel-anime-80s/sample.mp4) · [字幕](samples/53-cel-anime-80s/sample.srt) · [素材来源](samples/53-cel-anime-80s/CREDITS.txt)
 
 [![末班电车](samples/53-cel-anime-80s/poster.jpg)](samples/53-cel-anime-80s/sample.mp4)
-
-### 54 · 科幻情景喜剧卡通（Sci-Fi Sitcom Toon）
-
-科幻情景喜剧卡通：成人向的科幻搞笑动画，粗黑线条一直在微微抖动，平涂上色，一个面瘫一个慌张的搭档，靠对话和反应镜头出笑点。
-
-**样片：《月亮跟着我》** · 10 秒 · [视频](samples/54-scifi-toon/sample.mp4) · [字幕](samples/54-scifi-toon/sample.srt) · [素材来源](samples/54-scifi-toon/CREDITS.txt)
-
-[![月亮跟着我](samples/54-scifi-toon/poster.jpg)](samples/54-scifi-toon/sample.mp4)
-
-### 55 · 50s 扁平卡通（Mid-century Cartoon）
-
-50s 扁平卡通：50 年代复古动画，人和东西都画成简单几何形，颜色印得和线条故意错开几个像素，背景只是一块平涂色块，配冷爵士，像老式科教片一样一步一步教你。
-
-**样片：《黄油面朝下》** · 10 秒 · [视频](samples/55-midcentury-toon/sample.mp4) · [字幕](samples/55-midcentury-toon/sample.srt) · [素材来源](samples/55-midcentury-toon/CREDITS.txt)
-
-[![黄油面朝下](samples/55-midcentury-toon/poster.jpg)](samples/55-midcentury-toon/sample.mp4)
 
 ### 56 · 搞笑历史卡通（Comic History Cartoon）
 
@@ -401,42 +385,6 @@
 **样片：《为什么珠峰在这里》** · 36 秒 · [视频](samples/98-map-explainer/sample.mp4) · [字幕](samples/98-map-explainer/sample.srt) · [素材来源](samples/98-map-explainer/CREDITS.txt)
 
 [![为什么珠峰在这里](samples/98-map-explainer/poster.jpg)](samples/98-map-explainer/sample.mp4)
-
-### 案卷 02 · 百慕大三角（52 · 1930s 橡皮管卡通）
-
-戴礼帽的收音机机器人侦探用放大镜查地球仪，再伸长橡皮管手臂翻出对比图：百慕大三角的失踪率并不比其他繁忙海域高，真凶是风暴和人为失误。黑白手绘、老胶片划痕、爵士乐队配乐。
-
-**样片：《百慕大三角》** · 10 秒 · [视频](AI异常调查所/02-bermuda-triangle/sample.mp4) · [字幕](AI异常调查所/02-bermuda-triangle/sample.srt) · [素材来源](AI异常调查所/02-bermuda-triangle/CREDITS.txt)
-
-[![百慕大三角](AI异常调查所/02-bermuda-triangle/poster.jpg)](AI异常调查所/02-bermuda-triangle/sample.mp4)
-
-### 案卷 03 · Wow! 信号（62 · CRT 字符终端）
-
-琥珀色终端开机，1977 年的射电打印纸滚动停下，`6EQUJ5` 被反白圈出并打上“WOW!”；AI 检索档案后，这六个字符散成粒子，重组成一团被磁星耀斑点亮的氢气云（2024 年的新假说）。全片画面都由真实字符拼成。
-
-**样片：《Wow! 信号》** · 11 秒 · [视频](AI异常调查所/03-wow-signal/sample.mp4) · [字幕](AI异常调查所/03-wow-signal/sample.srt) · [素材来源](AI异常调查所/03-wow-signal/CREDITS.txt)
-
-[![Wow! 信号](AI异常调查所/03-wow-signal/poster.jpg)](AI异常调查所/03-wow-signal/sample.mp4)
-
-### 案卷 04 · 1518 跳舞瘟疫（52 · 1930s 橡皮管卡通 · 正片）
-
-第一部正片。1518 年斯特拉斯堡，一个女人在街上跳舞停不下来，邻居一个个加入，官府的“疗法”是搭舞台、请乐队——结果跳的人更多。AI 侦探叫停音乐，在定格的人群里调查：饥荒、酷暑、疾病、恐惧，最流行的解释是压力引发的集体癔症，麦角中毒说至今未定。九月舞蹈停止，乐手一个个收工，侦探拉上圈形转场。
-
-**正片：《1518 跳舞瘟疫》** · 60 秒 · [视频](AI异常调查所/04-dancing-plague-1518/film.mp4) · [字幕](AI异常调查所/04-dancing-plague-1518/film.srt) · [素材来源](AI异常调查所/04-dancing-plague-1518/CREDITS.txt)
-
-[![1518 跳舞瘟疫](AI异常调查所/04-dancing-plague-1518/poster.jpg)](AI异常调查所/04-dancing-plague-1518/film.mp4)
-
-## 中华上下五千年
-
-用搞笑历史卡通（56）的纸偶和印刷地图，从古到今讲一遍中华历史的系列。
-
-### 预告片（56 · 搞笑历史卡通）
-
-一张漫画页摊在桌上，镜头推进第一格：穿青绿长袍的“华夏”纸偶从海上跳进来，把一小块“夏”贴到黄河边；之后每换一个朝代就换一顶帽子，七国的纸被撕开、又被“秦”一巴掌拍平，汉朝的骆驼走出丝绸之路，三国撕成三块、隋唐用胶带粘回去，草原骑手把“元”一路铺到天边，明朝的船队南下，清朝版图最大。1840 年那一格变暗，没有笑点；之后 1911、1949、1978 三个小格，最后拉回整页，片名卡落下：第一集《黄河边的第一块地》，敬请期待。
-
-**预告片：《中华上下五千年》** · 112 秒 · [视频](中华上下五千年/00-trailer/trailer.mp4) · [字幕](中华上下五千年/00-trailer/trailer.srt) · [素材来源](中华上下五千年/00-trailer/CREDITS.txt)
-
-[![中华上下五千年 预告片](中华上下五千年/00-trailer/poster.jpg)](中华上下五千年/00-trailer/trailer.mp4)
 
 ---
 

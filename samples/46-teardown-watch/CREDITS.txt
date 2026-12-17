@@ -1,0 +1,7 @@
+《一块开源智能手表》 · Exploded Teardown · sample
+Made with Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar) style: Exploded Teardown.
+Product and geometry: ZSWatch (https://github.com/ZSWatch) — Watch-3D @799a2f7 (assembled STEP) and Watch-HW @269a62a (KiCad board), GPL-3.0, by the ZSWatch project (Jakob Krantz, Daniel Kampert and contributors). STEP triangulated with occt-import-js (LGPL-2.1).
+Voice: MiniMax speech synthesis, generated with the user's own MiniMax account.
+Fonts: Noto Sans SC, IBM Plex Sans, IBM Plex Mono (SIL Open Font License).
+HDRI: Poly Haven "photo_studio_loft_hall" (CC0).
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
